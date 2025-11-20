@@ -46,14 +46,8 @@ build/
 .env.*.local
 config.py
 
-# 数据文件（包含敏感信息或大文件）
-data/input/*.pdf
-data/output/*.md
-data/cache/*.json
-data/logs/*.log
-data/markmap/*.html
-data/markmap/*.pdf
-data/markmap/cache.json
+# 数据文件 - 已移除忽略规则，data 目录将被上传
+# 如果需要忽略某些特定文件，可以在这里添加
 
 # 投资学目录（包含大量PDF和MD文件）
 投资学/
