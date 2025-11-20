@@ -1,0 +1,95 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+venv/
+env/
+ENV/
+.venv
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# 构建输出
+dist/
+build/
+*.tsbuildinfo
+
+# 环境变量和配置
+.env
+.env.local
+.env.*.local
+config.py
+
+# 数据文件（包含敏感信息或大文件）
+data/input/*.pdf
+data/output/*.md
+data/cache/*.json
+data/logs/*.log
+data/markmap/*.html
+data/markmap/*.pdf
+data/markmap/cache.json
+
+# 投资学目录（包含大量PDF和MD文件）
+投资学/
+
+# 编辑器
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+logs/
+
+# 临时文件
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# 测试覆盖率
+.coverage
+htmlcov/
+.pytest_cache/
+
+# 其他
+specs
+.claude
+CLAUDE.md
+Dockerfile
+public
+public_dist
+

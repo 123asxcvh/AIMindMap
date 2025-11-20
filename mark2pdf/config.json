@@ -1,0 +1,22 @@
+{
+  "input": {
+    "path": "/Users/alexwood/Desktop/python/网页App/mindmap_generator/data/output",
+    "extensions": [
+      ".md"
+    ]
+  },
+  "output": {
+    "path": "/Users/alexwood/Desktop/python/网页App/mindmap_generator/data/pdf",
+    "createDirIfNotExist": true,
+    "maintainDirStructure": true
+  },
+  "options": {
+    "concurrent": 4,
+    "timeout": 60000,
+    "format": "A3",
+    "orientation": "landscape"
+  },
+  "features": {
+    "incremental": false
+  }
+}

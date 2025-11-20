@@ -1,0 +1,23 @@
+{
+  "input": {
+    "path": "/Users/alexwood/Desktop/python/网页App/z哥/markdown",
+    "extensions": [".md"]
+  },
+  "output": {
+    "path": "/Users/alexwood/Desktop/python/网页App/z哥/pdf/bilibili_pdf_new",
+    "createDirIfNotExist": true,
+    "maintainDirStructure": true
+  },
+  "options": {
+    "concurrent": 3,
+    "timeout": 30000,
+    "format": "A4",
+    "orientation": "portrait"
+  },
+  "features": {
+    "incremental": false
+  }
+}
+
+
+
